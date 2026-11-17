@@ -1,18 +1,18 @@
 <!-- BEGIN codex-downloads-current-release -->
 # AI-Network 下载
 
-当前正式版本：**1.0.10-payment.20261104.2**。
+当前正式版本：**1.0.10-payment.20261112.1.localtest.1**。
 
 | 产品与平台 | 官网下载 | GitHub 下载 | SHA-256 |
 | --- | --- | --- | --- |
-| AI-Network · win-x64 | [官网下载](https://dl.codextwin.com/downloads/AI-Network-1.0.10-payment.20261104.2-win-x64.exe) | [GitHub 下载](https://github.com/haidongxu2000/ai-network-downloads/releases/download/v1.0.10-payment.20261104.2/AI-Network-1.0.10-payment.20261104.2-win-x64.exe) | `416d437419d55370ca64a815e5a6f59751b83cf79bb73224e2675ad5e1e9f56a` |
-| AI-Network · mac-arm64 | [官网下载](https://dl.codextwin.com/downloads/AI-Network-1.0.10-payment.20261104.2-mac-arm64.dmg) | [GitHub 下载](https://github.com/haidongxu2000/ai-network-downloads/releases/download/v1.0.10-payment.20261104.2/AI-Network-1.0.10-payment.20261104.2-mac-arm64.dmg) | `6bc9e6f50d9ccc2bc0fa435fa30e7d4d3d8cc8e74eb484e2b58837d50fc25239` |
-| AI-Network · mac-x64 | [官网下载](https://dl.codextwin.com/downloads/AI-Network-1.0.10-payment.20261104.2-mac-x64.dmg) | [GitHub 下载](https://github.com/haidongxu2000/ai-network-downloads/releases/download/v1.0.10-payment.20261104.2/AI-Network-1.0.10-payment.20261104.2-mac-x64.dmg) | `ff46383bd67465e972089493baba537b012426230f6876eed66d9cefbd1e8576` |
-| AI-Network · linux-x64 | [官网下载](https://dl.codextwin.com/downloads/AI-Network-1.0.10-payment.20261104.2-linux-x86_64.AppImage) | [GitHub 下载](https://github.com/haidongxu2000/ai-network-downloads/releases/download/v1.0.10-payment.20261104.2/AI-Network-1.0.10-payment.20261104.2-linux-x86_64.AppImage) | `15449cbc343884d8f5acf01c6409c311f8fc44af64bcc21634df013e1fba1cd7` |
+| AI-Network · win-x64 | [官网下载](https://dl.codextwin.com/downloads/AI-Network-1.0.10-payment.20261112.1.localtest.1-win-x64.exe) | [GitHub 下载](https://github.com/haidongxu2000/ai-network-downloads/releases/download/v1.0.10-payment.20261112.1.localtest.1/AI-Network-1.0.10-payment.20261112.1.localtest.1-win-x64.exe) | `aff04ff16cf0d32ba4f52eb77c53a38193e2c9c93c1e5343359517ae2d9e0204` |
+| AI-Network · mac-arm64 | [官网下载](https://dl.codextwin.com/downloads/AI-Network-1.0.10-payment.20261112.1.localtest.1-mac-arm64.dmg) | [GitHub 下载](https://github.com/haidongxu2000/ai-network-downloads/releases/download/v1.0.10-payment.20261112.1.localtest.1/AI-Network-1.0.10-payment.20261112.1.localtest.1-mac-arm64.dmg) | `8a4c0a9fcaee6c870da3a1a9325a23299a2c8e93921bdd787ef259fbc2cd86b0` |
+| AI-Network · mac-x64 | [官网下载](https://dl.codextwin.com/downloads/AI-Network-1.0.10-payment.20261112.1.localtest.1-mac-x64.dmg) | [GitHub 下载](https://github.com/haidongxu2000/ai-network-downloads/releases/download/v1.0.10-payment.20261112.1.localtest.1/AI-Network-1.0.10-payment.20261112.1.localtest.1-mac-x64.dmg) | `5fc511c958dcc81076c97cbead7b2b092c9fd0269214fd1c10954c8bf807d6f6` |
+| AI-Network · linux-x64 | [官网下载](https://dl.codextwin.com/downloads/AI-Network-1.0.10-payment.20261112.1.localtest.1-linux-x86_64.AppImage) | [GitHub 下载](https://github.com/haidongxu2000/ai-network-downloads/releases/download/v1.0.10-payment.20261112.1.localtest.1/AI-Network-1.0.10-payment.20261112.1.localtest.1-linux-x86_64.AppImage) | `a052202aa8eb9dd24ea783ef62351fa09fb36f5c21688094d72b65e2b30beefb` |
 
-[官网](https://codextwin.com/network/) · [发布说明](https://github.com/haidongxu2000/ai-network-downloads/releases/tag/v1.0.10-payment.20261104.2) · [SHA256SUMS](https://github.com/haidongxu2000/ai-network-downloads/releases/download/v1.0.10-payment.20261104.2/SHA256SUMS.txt)
+[官网](https://codextwin.com/network/) · [发布说明](https://github.com/haidongxu2000/ai-network-downloads/releases/tag/v1.0.10-payment.20261112.1.localtest.1) · [SHA256SUMS](https://github.com/haidongxu2000/ai-network-downloads/releases/download/v1.0.10-payment.20261112.1.localtest.1/SHA256SUMS.txt)
 
-Windows 和 Linux 在用户电脑构建；macOS 两种芯片由 GitHub Actions 构建。应用源码保存在私有仓库，公开仓库只提供安装包、校验值和脱敏构建审计。构建及自动检查通过不等于全部平台均已完成真机体验或真实 TUN 吞吐验收。
+Windows 和 Linux 在用户电脑构建；macOS 两种芯片由 GitHub Actions 构建。应用源码保存在私有仓库，公开仓库只提供安装包、校验值和脱敏构建审计。构建及自动检查通过不等于全部平台均已完成真机体验或真实 TUN 吞吐验收。macOS 安装包没有 Developer ID 签名、未经 Apple 公证；本发布未做真实账号 GUI 淘宝验收。版本名保留 localtest.1，与官网已发布原包同步，没有改名重打。
 <!-- END codex-downloads-current-release -->
 
 <details><summary>历史版本说明</summary>
