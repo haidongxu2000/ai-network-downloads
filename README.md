@@ -3,12 +3,14 @@
 
 当前正式版本：**1.0.10-payment.20261112.1.localtest.1**。
 
+2026-11-18：Windows 与 Linux 已更新为构建 1272298（含 DNS 引导修复）。版本号不变，请用 SHA-256 区分。macOS 未改。安装包未签名。本轮不含后续文案修正。
+
 | 产品与平台 | 官网下载 | GitHub 下载 | SHA-256 |
 | --- | --- | --- | --- |
-| AI-Network · win-x64 | [官网下载](https://dl.codextwin.com/downloads/AI-Network-1.0.10-payment.20261112.1.localtest.1-win-x64.exe) | [GitHub 下载](https://github.com/haidongxu2000/ai-network-downloads/releases/download/v1.0.10-payment.20261112.1.localtest.1/AI-Network-1.0.10-payment.20261112.1.localtest.1-win-x64.exe) | `aff04ff16cf0d32ba4f52eb77c53a38193e2c9c93c1e5343359517ae2d9e0204` |
+| AI-Network · win-x64 | [官网下载](https://dl.codextwin.com/downloads/AI-Network-1.0.10-payment.20261112.1.localtest.1-win-x64.exe) | [GitHub 下载](https://github.com/haidongxu2000/ai-network-downloads/releases/download/v1.0.10-payment.20261112.1.localtest.1/AI-Network-1.0.10-payment.20261112.1.localtest.1-win-x64.exe) | `90e39575d49d9915cbc81cdf398bc45f5843b4204ef4d966c62ab8784e6cff26` |
 | AI-Network · mac-arm64 | [官网下载](https://dl.codextwin.com/downloads/AI-Network-1.0.10-payment.20261112.1.localtest.1-mac-arm64.dmg) | [GitHub 下载](https://github.com/haidongxu2000/ai-network-downloads/releases/download/v1.0.10-payment.20261112.1.localtest.1/AI-Network-1.0.10-payment.20261112.1.localtest.1-mac-arm64.dmg) | `8a4c0a9fcaee6c870da3a1a9325a23299a2c8e93921bdd787ef259fbc2cd86b0` |
 | AI-Network · mac-x64 | [官网下载](https://dl.codextwin.com/downloads/AI-Network-1.0.10-payment.20261112.1.localtest.1-mac-x64.dmg) | [GitHub 下载](https://github.com/haidongxu2000/ai-network-downloads/releases/download/v1.0.10-payment.20261112.1.localtest.1/AI-Network-1.0.10-payment.20261112.1.localtest.1-mac-x64.dmg) | `5fc511c958dcc81076c97cbead7b2b092c9fd0269214fd1c10954c8bf807d6f6` |
-| AI-Network · linux-x64 | [官网下载](https://dl.codextwin.com/downloads/AI-Network-1.0.10-payment.20261112.1.localtest.1-linux-x86_64.AppImage) | [GitHub 下载](https://github.com/haidongxu2000/ai-network-downloads/releases/download/v1.0.10-payment.20261112.1.localtest.1/AI-Network-1.0.10-payment.20261112.1.localtest.1-linux-x86_64.AppImage) | `a052202aa8eb9dd24ea783ef62351fa09fb36f5c21688094d72b65e2b30beefb` |
+| AI-Network · linux-x64 | [官网下载](https://dl.codextwin.com/downloads/AI-Network-1.0.10-payment.20261112.1.localtest.1-linux-x86_64.AppImage) | [GitHub 下载](https://github.com/haidongxu2000/ai-network-downloads/releases/download/v1.0.10-payment.20261112.1.localtest.1/AI-Network-1.0.10-payment.20261112.1.localtest.1-linux-x86_64.AppImage) | `0f5d56c38bfed3905326347a07ec422ae118e3824c12e9b38caad256fd5d81e4` |
 
 [官网](https://codextwin.com/network/) · [发布说明](https://github.com/haidongxu2000/ai-network-downloads/releases/tag/v1.0.10-payment.20261112.1.localtest.1) · [SHA256SUMS](https://github.com/haidongxu2000/ai-network-downloads/releases/download/v1.0.10-payment.20261112.1.localtest.1/SHA256SUMS.txt)
 
